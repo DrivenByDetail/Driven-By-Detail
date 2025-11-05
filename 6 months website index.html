@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Driven by Detail</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #111;
+    color: #eee;
+    scroll-behavior: smooth; /* Enables smooth scrolling */
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #000;
+    border-bottom: 4px solid #00f0ff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .logo {
+    height: 60px;
+    position: relative;
+    overflow: hidden;
+  }
+  .logo::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(120deg, rgba(255,255,255,0.2), rgba(255,255,255,0.8), rgba(255,255,255,0.2));
+    transform: skewX(-25deg);
+    animation: glint 2s infinite;
+  }
+  @keyframes glint {
+    0% { left: -75%; }
+    100% { left: 125%; }
+  }
+  nav a {
+    margin-left: 30px;
+    color: #00f0ff;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  nav a:hover {
+    color: #fff;
+  }
+  .hero {
+    height: 80vh;
+    background: url('your-street-art-hero.jpg') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 4rem;
+    color: #00f0ff;
+    text-shadow: 2px 2px #000;
+  }
+  .hero button {
+    margin-top: 20px;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    color: #fff;
+    background: #00f0ff;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+  }
+  .hero button:hover {
+    background: #00c8ff;
+  }
+  section {
+    padding: 60px 50px;
+  }
+  .services, .pricing, .gallery, .before-after {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .card {
+    background: #222;
+    border: 2px solid #00f0ff;
+    border-radius: 15px;
+    padding: 20px;
+    flex: 1 1 calc(33% - 40px);
+    min-width: 250px;
+  }
+  .card h3 {
+    color: #00f0ff;
+  }
+  .before-after img {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #00f0ff;
+  }
+  footer {
+    padding: 20px 50px;
+    text-align: center;
+    background: #000;
+    border-top: 4px solid #00f0ff;
+  }
+  input, textarea {
+    background: #111;
+    color: #eee;
+    border: 2px solid #00f0ff;
+    border-radius: 10px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="6months.png" alt="Driven by Detail Logo" class="logo">
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Driven by Detail</h1>
+  <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book Your Detail</button>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Driven by Detail is a teen-owned car detailing business specializing in street-level style and professional care. We turn every car into a showstopper.</p>
+  <p>Our mission is to provide top-quality detailing services with meticulous attention to detail. We believe every car deserves to shine, inside and out. From thorough interior cleaning and leather conditioning to exterior washing and rim shining, we go above and beyond to ensure your vehicle looks its absolute best.</p>
+  <p>Customer satisfaction is at the heart of everything we do. We strive to build trust with every client and transform even the dirtiest cars into vehicles you'll be proud to drive.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Exterior Detail</h3>
+      <p>Includes engine bay wash, clay bar treatment, rim shining, spray foam & bug removal.</p>
+    </div>
+    <div class="card">
+      <h3>Interior Detail</h3>
+      <p>Includes leather steaming + conditioner, carpet cleansing, and odor removal.</p>
+    </div>
+    <div class="card">
+      <h3>Full Car Detail</h3>
+      <p>Includes all exterior and interior services combined for a complete detail.</p>
+    </div>
+  </div>
+</section>
+
+<section id="before-after">
+  <h2>Before & After</h2>
+  <div class="before-after">
+    <div class="card">
+      <h3>Dirty Car</h3>
+      <img src="before1.jpg" alt="Dirty Car">
+    </div>
+    <div class="card">
+      <h3>After Detailing</h3>
+      <img src="after1.jpg" alt="Clean Car">
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div class="card"><img src="car1.jpg" style="width:100%;border-radius:10px;"></div>
+    <div class="card"><img src="car2.jpg" style="width:100%;border-radius:10px;"></div>
+    <div class="card"><img src="car3.jpg" style="width:100%;border-radius:10px;"></div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="pricing">
+    <div class="card">
+      <h3>Exterior Detail</h3>
+      <p>Price: $100</p>
+      <p>Includes: Engine bay wash, clay bar treatment, rim shining, spray foam & bug removal.</p>
+    </div>
+    <div class="card">
+      <h3>Interior Detail</h3>
+      <p>Price: $100</p>
+      <p>Includes: Leather steaming + conditioner, carpet cleansing, and odor removal.</p>
+    </div>
+    <div class="card">
+      <h3>Full Car Detail</h3>
+      <p>Price: $160</p>
+      <p>Includes all exterior and interior services combined for a complete detail.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact / Book</h2>
+  <form action="https://formspree.io/f/xkgpdwjd" method="POST">
+    <input type="text" name="name" placeholder="Name" required style="padding:10px;margin:5px;width:100%;">
+    <input type="email" name="email" placeholder="Email" required style="padding:10px;margin:5px;width:100%;">
+    <input type="text" name="car" placeholder="Car Type / Model" required style="padding:10px;margin:5px;width:100%;">
+    <textarea name="service" placeholder="Service Needed" style="padding:10px;margin:5px;width:100%;"></textarea>
+    <button type="submit" style="padding:15px 30px;margin-top:10px;background:#00f0ff;color:#fff;border:none;border-radius:10px;">Send</button>
+  </form>
+  <p style="margin-top:10px;">After submitting, you will receive a confirmation email, and we’ll contact you to schedule your detail.</p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Driven by Detail</p>
+</footer>
+
+</body>
+</html>
